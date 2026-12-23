@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dose-report-kit"
+version = "0.2.0"
+description = "Privacy-conscious summaries of occupational dosimetry badge readings from CSV"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["dosimetry", "radiation-protection", "csv", "reporting", "healthcare"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.scripts]
+dose-report-kit = "dose_report_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
